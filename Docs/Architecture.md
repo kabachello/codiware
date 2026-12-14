@@ -207,7 +207,9 @@ The root `includes.json` registers bundled third-party packages and their shippe
 | Font Awesome 4 | MIT/OFL | Default icon set compatible with ExFace |
 | MDI SVG icons | Apache 2.0 | Supplemental file, Git, and panel icons |
 
-Monaco Editor 0.57.0 is bundled in `public/monaco/node_modules/monaco-editor/`, including its prebuilt `min/` AMD distribution, declarations and license notices. It is loaded through the shared `public/js/editors/monacoLoader.js`; the host's `INCLUDES.MONACO_JS_BASE` override remains supported. Updating the bundle is a maintainer task; Composer installations require no npm install or build step. The asset controller must support Monaco worker URLs and cache headers.
+Monaco Editor 0.58.0 is bundled in `public/monaco/node_modules/monaco-editor/`, including its prebuilt `min/` AMD distribution, declarations and license notices. It is loaded through the shared `public/js/editors/monacoLoader.js`; the host's `INCLUDES.MONACO_JS_BASE` override remains supported. Updating the bundle is a maintainer task; Composer installations require no npm install or build step. The asset controller must support Monaco worker URLs and cache headers.
+
+The bundle includes Monaco's pinned dependencies: DOMPurify 3.4.17, Marked 14.0.0 and `@vscode/diff` 0.0.2-145, plus DOMPurify's optional `@types/trusted-types` 2.0.7. Keep these aligned with the upstream prebuilt distribution: overriding a dependency in npm does not replace the copy embedded in `min/`. Monaco 0.58 blocks remote images in editor Markdown (such as hover documentation) by default; `data:` images remain supported. This does not change the separate Markian Markdown editor.
 
 ## Web API
 

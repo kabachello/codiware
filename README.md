@@ -34,7 +34,7 @@ workbench) and operate on a configurable set of workspace folders.
 composer require axenox/codiware
 ```
 
-Monaco Editor 0.57.0 is bundled with its prebuilt browser assets; no npm install
+Monaco Editor bundled with its prebuilt browser assets; no npm install
 or compilation is required. Other front-end dependencies use `npm-asset/*`
 packages through [Asset Packagist](https://asset-packagist.org), enabled in
 `composer.json`.

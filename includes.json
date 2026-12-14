@@ -1,7 +1,7 @@
 [
     {
         "name": "npm-asset/monaco-editor",
-        "version": "0.57.0",
+        "version": "0.58.0",
         "licenses": [
             {
                 "name": "MIT",
@@ -13,7 +13,7 @@
     },
     {
         "name": "npm-asset/dompurify",
-        "version": "3.4.15",
+        "version": "3.4.17",
         "licenses": [
             {
                 "name": "MPL-2.0",
@@ -26,6 +26,18 @@
         ],
         "description": "DOM-only XSS sanitizer for HTML, MathML and SVG",
         "homepage": "https://github.com/cure53/DOMPurify"
+    },
+    {
+        "name": "npm-asset/vscode--diff",
+        "version": "0.0.2-145",
+        "licenses": [
+            {
+                "name": "MIT",
+                "file": "kabachello/codiware/public/monaco/node_modules/@vscode/diff/LICENSE"
+            }
+        ],
+        "description": "A high-performance diff algorithm implementation with WASM backend, ported from VS Code",
+        "homepage": "https://github.com/microsoft/vscode-packages/tree/main/vscode-diff"
     },
     {
         "name": "npm-asset/marked",
